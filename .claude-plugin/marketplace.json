@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "RumbleJack56's agent skills, one plugin per bucket.",
-    "version": "0.5.0"
+    "version": "0.6.0"
   },
   "plugins": [
     {
       "name": "content",
       "source": "./",
       "description": "Writing and reviewing content: short-form video scripts, hooks and social posts",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "strict": false,
       "skills": [
         "./skills/content/content-principles"
@@ -22,10 +22,11 @@
       "name": "engineering",
       "source": "./",
       "description": "Engineering playbooks: a lazy senior-dev discipline for any code change, plus React Native with Expo (server state, client state, over-the-air release)",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "strict": false,
       "skills": [
         "./skills/engineering/client-state-setup",
+        "./skills/engineering/engineering-lifecycle",
         "./skills/engineering/ota-playbook",
         "./skills/engineering/senior-dev",
         "./skills/engineering/server-api-setup"
@@ -35,7 +36,7 @@
       "name": "frontend",
       "source": "./",
       "description": "Frontend design: art direction and anti-slop styling for websites and app screens",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "strict": false,
       "skills": [
         "./skills/frontend/design-taste-frontend"
@@ -45,7 +46,7 @@
       "name": "general-productivity",
       "source": "./",
       "description": "Second brain for Claude Code and Obsidian (FLAP method): capture, route, plan the day, projects, routines, reminders, knowledge notes. Works from the plugin or npx skills; brain-setup installs the engine",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "strict": false,
       "skills": [
         "./skills/general-productivity/backlog",
@@ -68,7 +69,7 @@
       "name": "niche",
       "source": "./",
       "description": "Specialized, opinionated setups for specific tools and environments",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "strict": false,
       "skills": [
         "./skills/niche/setup-vps"
