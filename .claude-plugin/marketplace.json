@@ -27,6 +27,7 @@
       "skills": [
         "./skills/engineering/client-state-setup",
         "./skills/engineering/engineering-lifecycle",
+        "./skills/engineering/go-style",
         "./skills/engineering/ota-playbook",
         "./skills/engineering/senior-dev",
         "./skills/engineering/server-api-setup"

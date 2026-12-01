@@ -1,0 +1,42 @@
+# golangci-lint v2 configuration from the go-style skill. Copy to .golangci.yml.
+# Every linter added to the standard set enforces a rule of the skill. Add new ones one at a time.
+version: "2"
+
+linters:
+  default: standard # errcheck, govet, ineffassign, staticcheck, unused
+  enable:
+    - bodyclose # unclosed HTTP response bodies
+    - errname # ErrX sentinels and XError types
+    - errorlint # errors.Is and errors.As with wrapped errors
+    - gosec # math/rand for secrets, injection, file permissions
+    - misspell # spelling in comments and strings
+    - nakedret # naked returns only in functions of 10 lines or fewer
+    - nilerr # returning nil after an error check failed
+    - noctx # outgoing HTTP requests without a context
+    - nolintlint # //nolint without a linter name and a reason
+    - recvcheck # mixed receiver kinds on one type
+    - revive # doc comments, initialisms, receiver names, else after return, ctx first
+    - thelper # t.Helper() first; ctx before t
+    - unconvert # conversions to the type a value already has
+    - usestdlibvars # literals where http.MethodGet or http.StatusOK exist
+    - usetesting # t.TempDir, t.Setenv and t.Context in tests
+  settings:
+    nakedret:
+      max-func-lines: 10 # Google: naked returns only in small functions (default 30)
+    nolintlint:
+      require-specific: true # //nolint:errcheck
+      require-explanation: true # //nolint:errcheck // reason
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters: [gosec] # tests may use math/rand, fixed file modes and fake secrets
+
+formatters:
+  enable:
+    - gofmt # the only layout; simplify (-s) is on by default
+    - goimports # removes unused imports, separates the standard library
+  settings:
+    gofmt:
+      rewrite-rules:
+        - pattern: "interface{}"
+          replacement: "any"

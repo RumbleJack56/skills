@@ -15,6 +15,7 @@ npx skills add https://github.com/RumbleJack56/skills/tree/main/skills/engineeri
 |---|---|
 | [`client-state-setup`](client-state-setup/SKILL.md) | Sets up client state in an Expo React Native app with Zustand. |
 | [`engineering-lifecycle`](engineering-lifecycle/SKILL.md) | Four-phase workflow for substantial engineering work: Explore, Design, Execute, Verify. |
+| [`go-style`](go-style/SKILL.md) | Google-style Go and the tools that enforce it. |
 | [`ota-playbook`](ota-playbook/SKILL.md) | Sets up and runs releases for an Expo React Native app: EAS Update, runtime version, channels, rollouts, rollbacks and a server-enforced minimum app version (HTTP 426). |
 | [`senior-dev`](senior-dev/SKILL.md) | Lazy senior developer discipline for any code change: solve the whole problem with the least new code. |
 | [`server-api-setup`](server-api-setup/SKILL.md) | Sets up server state in an Expo React Native app with Supabase, Zod and TanStack Query: feature modules (schema, api, queries, mutations), query keys, stale times, invalidation, Realtime and the auth session. |
