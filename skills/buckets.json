@@ -12,7 +12,7 @@
     "shipped": true
   },
   "engineering": {
-    "description": "Engineering playbooks: a lazy senior-dev discipline for any code change, plus React Native with Expo (server state, client state, over-the-air release)",
+    "description": "Engineering playbooks: a lazy senior-dev discipline for any code change, a four-phase lifecycle for substantial work, Google-style Go with its tooling and framework guides, plus React Native with Expo (server state, client state, over-the-air release)",
     "shipped": true
   },
   "content": {
